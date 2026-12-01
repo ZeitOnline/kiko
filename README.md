@@ -308,7 +308,7 @@ container user is not root.
 Base is `debian:trixie-slim` with a non-root user `kiko`:
 
   - `curl`, `git`, `jq`, `ripgrep`, `kustomize`, `skopeo`
-  - `nginx`, PostgreSQL 17, `postgrest`, `wiretap`
+  - `nginx`, PostgreSQL 17, `postgrest`, `wiretap`, `croc`
   - `uv` and Python 3.14
   - `uv`-installed tools: `editorconfig-checker`, `lefthook`, `ruff`,
     `tox`, `yamllint`, `yq`
