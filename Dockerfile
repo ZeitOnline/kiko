@@ -18,6 +18,10 @@ RUN curl -fsSL https://pb33f.io/wiretap/install.sh | bash
 ARG POSTGREST_VERSION=13.0.8
 RUN curl -fsSL "https://github.com/PostgREST/postgrest/releases/download/v${POSTGREST_VERSION}/postgrest-v${POSTGREST_VERSION}-ubuntu-aarch64.tar.xz" | tar xJ -C /usr/local/bin postgrest
 
+# install croc
+ARG CROC_VERSION=11.6.6
+RUN curl -fsSL "https://github.com/schollz/croc/releases/download/v${CROC_VERSION}/croc_v${CROC_VERSION}_Linux-ARM64.tar.gz" | tar xz -C /usr/local/bin croc
+
 # set up user and workspace
 ARG USER=kiko
 ARG WORK=/workspace
